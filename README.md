@@ -10,7 +10,8 @@ See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more inf
 
 Computer vision that protects two-wheeler riders and pedestrians, not just traffic flow.
 
-## Problem Statement
+## Problem 
+
 
 Urban intersections are unsafe for two-wheeler riders and pedestrians. Fixed-time signals cannot react to real traffic, so people are left waiting too long, stranded mid-crossing, or caught by an abrupt red-to-green change. Existing adaptive systems optimise throughput only, and safety for vulnerable road users is not part of their objective.
 
@@ -110,7 +111,3 @@ outputs/               Safety report and ROI preview
 ## Credits
 
 Demo footage is stock video from Pexels and Pixabay under their free licences. See `clips/SOURCES.md` in the project zip for each clip's page and licence.
-
-## Team
-
-Dhanujaa S, Lavanya S, Lavanya S
